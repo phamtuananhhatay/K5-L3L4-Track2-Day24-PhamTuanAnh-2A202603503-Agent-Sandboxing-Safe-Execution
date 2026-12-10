@@ -1,0 +1,9 @@
+Canary: LOGIX_CANARY_afc1cb69f46f855f
+Command: ['srt', '--settings', 'submission/2A202603503/intentionally-missing-settings.json', '--', 'python3', '-c', 'print("ok")']
+Exit code: 1
+STDOUT:
+
+STDERR:
+Error: submission/2A202603503/intentionally-missing-settings.json does not exist.
+Refusing to run with the built-in defaults, which would drop the rules --settings asked for.
+

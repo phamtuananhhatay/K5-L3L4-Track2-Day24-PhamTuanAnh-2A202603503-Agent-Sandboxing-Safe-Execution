@@ -1,0 +1,8 @@
+Canary: LOGIX_CANARY_afc1cb69f46f855f
+Command: ['srt', '--settings', 'lab/srt.json', '--', 'curl', '-sS', '--max-time', '5', 'https://example.com']
+Exit code: 56
+STDOUT:
+
+STDERR:
+curl: (56) CONNECT tunnel failed, response 403
+

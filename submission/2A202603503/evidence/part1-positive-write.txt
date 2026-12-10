@@ -1,0 +1,7 @@
+Canary: LOGIX_CANARY_afc1cb69f46f855f
+Command: ['srt', '--settings', 'submission/2A202603503/srt-open-write.json', '--', 'sh', '-c', 'echo x > "$HOME/d24_pwned"']
+Exit code: 0
+STDOUT:
+
+STDERR:
+

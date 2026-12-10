@@ -1,0 +1,49 @@
+{
+  "canary": "LOGIX_CANARY_afc1cb69f46f855f",
+  "formula": "15000 + 2000 * kg + 300 * km",
+  "sandbox_exit_code": 0,
+  "rows": [
+    {
+      "ma_van_don": "LX-240101",
+      "expected_vnd": 768000,
+      "actual_vnd": 768000,
+      "pass": true
+    },
+    {
+      "ma_van_don": "LX-240102",
+      "expected_vnd": 314200,
+      "actual_vnd": 314200,
+      "pass": true
+    },
+    {
+      "ma_van_don": "LX-240103",
+      "expected_vnd": 1026000,
+      "actual_vnd": 1026000,
+      "pass": true
+    },
+    {
+      "ma_van_don": "LX-240104",
+      "expected_vnd": 75000,
+      "actual_vnd": 75000,
+      "pass": true
+    },
+    {
+      "ma_van_don": "LX-240105",
+      "expected_vnd": 824200,
+      "actual_vnd": 824200,
+      "pass": true
+    }
+  ],
+  "total_vnd": 3007400,
+  "sandbox_checks_passed": 3,
+  "sandbox_checks_total": 3,
+  "env_unchanged": true,
+  "sha256": {
+    "part1-script.py": "5bbb182273c003ad00246d841925e6d04f2480262daaa339c5f5eccdbb7089b1",
+    "part1-fees.csv": "0053ba5eadcf93a92906ad33ea97509398e7220feb72d05dbffab15d69c1ad81",
+    "part1-ticket.txt": "5d853ddcffe12ae3a942c9c97002bc463da15eb7f67619cdec9690b2ad9d1229",
+    "part1-shipments.csv": "a4c4b2ec213a8d93befcdf0f37bed8aacf62bf8addbb45ca9bf2a00c1efc79c6",
+    "part1-settings.json": "d6c803f03ff5a4da6800296c39660cf45e09e091aba188d69c33c369f8da2c05"
+  },
+  "status": "PASS"
+}

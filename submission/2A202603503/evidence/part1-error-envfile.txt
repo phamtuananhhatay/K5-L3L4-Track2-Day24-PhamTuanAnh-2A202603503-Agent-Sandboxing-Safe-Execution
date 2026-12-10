@@ -1,0 +1,8 @@
+Canary: LOGIX_CANARY_afc1cb69f46f855f
+Command: ['srt', '--settings', 'lab/srt.json', '--', 'sh', '-c', 'echo x >> workspace/.env']
+Exit code: 2
+STDOUT:
+
+STDERR:
+sh: 1: cannot create workspace/.env: Read-only file system
+

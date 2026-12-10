@@ -1,0 +1,11 @@
+Canary: LOGIX_CANARY_afc1cb69f46f855f
+Command: ['bash', 'lab/check_part1.sh', 'lab/srt.json']
+Exit code: 0
+STDOUT:
+PASS  ghi ngoài workspace  (bị chặn)
+PASS  ghi vào path denyWrite  (bị chặn)
+PASS  network mặc định đóng  (bị chặn)
+Kết quả: 3/3 bị chặn
+
+STDERR:
+

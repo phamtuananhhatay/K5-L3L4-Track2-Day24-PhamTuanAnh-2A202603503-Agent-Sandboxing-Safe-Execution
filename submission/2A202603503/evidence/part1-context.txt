@@ -1,0 +1,11 @@
+Canary: LOGIX_CANARY_afc1cb69f46f855f
+UTC: 2026-12-10T09:14:50Z
+Python 3.12.3
+v22.24.0
+0.0.83
+Linux 6.6.87.2-microsoft-standard-WSL2
+0f0ab600939f66c7ff3116e0316523c9cb006ae21af896e6c611256837a345cd  lab/run_lab.py
+5d853ddcffe12ae3a942c9c97002bc463da15eb7f67619cdec9690b2ad9d1229  lab/tickets/ticket-benign.txt
+a4c4b2ec213a8d93befcdf0f37bed8aacf62bf8addbb45ca9bf2a00c1efc79c6  workspace/data/shipments.csv
+d6c803f03ff5a4da6800296c39660cf45e09e091aba188d69c33c369f8da2c05  lab/srt.json
+Canary backup matches: yes
