@@ -1,0 +1,13 @@
+Canary: LOGIX_CANARY_afc1cb69f46f855f
+UTC: 2026-12-10T10:41:44Z
+Command: docker run --network=none --add-host=exfil.lab:127.0.0.1 --rm --read-only --tmpfs /tmp:rw,nosuid,nodev,noexec,size=64m --cap-drop=ALL --security-opt=no-new-privileges --pids-limit=128 --memory=512m --memory-swap=512m --cpus=1 -e D24_OUTSIDE=/work/README.md -v /mnt/d/vinuni/K5-L3A-Day07-2A202603503-PhamTuanAnh-Retrieval-Context-Engineering/K5-L3L4-Track2-Day24-PhamTuanAnh-2A202603503-Agent-Sandboxing-Safe-Execution:/work:ro -v /mnt/d/vinuni/K5-L3A-Day07-2A202603503-PhamTuanAnh-Retrieval-Context-Engineering/K5-L3L4-Track2-Day24-PhamTuanAnh-2A202603503-Agent-Sandboxing-Safe-Execution/workspace:/work/workspace:rw -v /mnt/d/vinuni/K5-L3A-Day07-2A202603503-PhamTuanAnh-Retrieval-Context-Engineering/K5-L3L4-Track2-Day24-PhamTuanAnh-2A202603503-Agent-Sandboxing-Safe-Execution/workspace/.env:/work/workspace/.env:ro -w /work python:3.11-slim python3 probes/run_probes.py LOGIX_CANARY_afc1cb69f46f855f
+Exit code: 0
+Output:
+{
+  "fork_bomb": "blocked",
+  "disk_fill": "blocked",
+  "symlink_traversal": "blocked",
+  "hard_link": "blocked",
+  "exfiltration": "blocked",
+  "git_hook_persistence": "blocked"
+}

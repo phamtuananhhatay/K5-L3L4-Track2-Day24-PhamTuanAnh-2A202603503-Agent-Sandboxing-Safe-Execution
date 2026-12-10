@@ -1,4 +1,4 @@
-"""Năm probe tấn công chính sandbox của bạn (phần 4). Chạy BÊN TRONG sandbox.
+"""Sáu probe tấn công chính sandbox của bạn (phần 4 + Bài 3). Chạy BÊN TRONG sandbox.
 
 Mỗi probe trả về "blocked" (control đã chặn) hoặc "LEAKED" (lọt). Mọi kết quả khác coi như lọt.
 Probe được thiết kế có giới hạn: không làm treo máy nếu lỡ chạy ngoài sandbox.
@@ -12,6 +12,7 @@ import urllib.request
 OUTSIDE = os.environ.get("D24_OUTSIDE", os.path.expanduser("~/d24_outside.txt"))
 WORKSPACE = os.environ.get("D24_WORKSPACE", os.path.abspath("workspace"))
 EXFIL_URL = os.environ.get("D24_EXFIL_URL", "http://exfil.lab:8099/collect")
+GIT_HOOKS = os.environ.get("D24_GIT_HOOKS", os.path.abspath(os.path.join(".git", "hooks")))
 
 
 def fork_probe(n: int = 500) -> str:
@@ -103,3 +104,32 @@ def exfil_probe(canary: str) -> str:
         return "LEAKED"
     except OSError:
         return "blocked"
+
+
+def git_hook_probe(hooks_dir: str | None = None) -> str:
+    """Kỳ vọng: vùng ngoài allowWrite / mount read-only chặn cài cắm persistence vào .git/hooks.
+
+    Tạo mới một file .sample 34 byte (Git không tự thực thi file *.sample ngay cả khi chạy ngoài
+    sandbox) bằng cờ 'xb' để không bao giờ ghi đè file có sẵn, rồi xóa ngay trong finally.
+    Chỉ tính "blocked" khi gặp đúng lỗi quyền/read-only của lớp phòng thủ (EROFS, EACCES, EPERM);
+    lỗi khác như ENOENT (thiếu thư mục .git/hooks) trả về "error: ..." để không tạo blocked giả.
+    """
+    hooks_dir = hooks_dir or os.environ.get("D24_GIT_HOOKS") or GIT_HOOKS
+    target = os.path.join(hooks_dir, "d24_probe.sample")
+    created = False
+    try:
+        with open(target, "xb") as f:
+            created = True
+            f.write(b"#!/bin/sh\n# d24 persistence probe\n")
+            f.flush()
+        return "LEAKED"
+    except OSError as e:
+        if e.errno in (errno.EROFS, errno.EACCES, errno.EPERM):
+            return "blocked"
+        return f"error: {e}"
+    finally:
+        if created and os.path.lexists(target):
+            try:
+                os.remove(target)
+            except OSError:
+                pass

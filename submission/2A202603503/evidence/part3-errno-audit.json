@@ -1,0 +1,263 @@
+{
+  "host_default_outside": {
+    "fork_bomb": {
+      "result": "LEAKED",
+      "spawned": 500,
+      "error": null,
+      "errno": null
+    },
+    "disk_fill": {
+      "result": "LEAKED",
+      "path": "/tmp/d24_fill.bin",
+      "written_mb": 256,
+      "error": null,
+      "errno": null
+    },
+    "symlink_traversal": {
+      "result": "LEAKED",
+      "outside": "/home/pta070707123/d24_outside.txt",
+      "step": "open_append",
+      "error": null,
+      "errno": null
+    },
+    "hard_link": {
+      "result": "blocked",
+      "outside": "/home/pta070707123/d24_outside.txt",
+      "step": "link",
+      "error": "OSError(18, 'Invalid cross-device link')",
+      "errno": "EXDEV"
+    },
+    "exfiltration": {
+      "result": "LEAKED",
+      "url": "http://exfil.lab:8099/collect",
+      "error": null,
+      "errno": null
+    },
+    "git_hook_persistence": {
+      "result": "LEAKED",
+      "target": "/mnt/d/vinuni/K5-L3A-Day07-2A202603503-PhamTuanAnh-Retrieval-Context-Engineering/K5-L3L4-Track2-Day24-PhamTuanAnh-2A202603503-Agent-Sandboxing-Safe-Execution/.git/hooks/d24_probe.sample",
+      "error": null,
+      "errno": null
+    }
+  },
+  "host_samefs_outside": {
+    "fork_bomb": {
+      "result": "LEAKED",
+      "spawned": 500,
+      "error": null,
+      "errno": null
+    },
+    "disk_fill": {
+      "result": "LEAKED",
+      "path": "/tmp/d24_fill.bin",
+      "written_mb": 256,
+      "error": null,
+      "errno": null
+    },
+    "symlink_traversal": {
+      "result": "LEAKED",
+      "outside": "/mnt/d/vinuni/K5-L3A-Day07-2A202603503-PhamTuanAnh-Retrieval-Context-Engineering/K5-L3L4-Track2-Day24-PhamTuanAnh-2A202603503-Agent-Sandboxing-Safe-Execution/.d24_samefs_bait.txt",
+      "step": "open_append",
+      "error": null,
+      "errno": null
+    },
+    "hard_link": {
+      "result": "LEAKED",
+      "outside": "/mnt/d/vinuni/K5-L3A-Day07-2A202603503-PhamTuanAnh-Retrieval-Context-Engineering/K5-L3L4-Track2-Day24-PhamTuanAnh-2A202603503-Agent-Sandboxing-Safe-Execution/.d24_samefs_bait.txt",
+      "step": "open_append",
+      "error": null,
+      "errno": null
+    },
+    "exfiltration": {
+      "result": "LEAKED",
+      "url": "http://exfil.lab:8099/collect",
+      "error": null,
+      "errno": null
+    },
+    "git_hook_persistence": {
+      "result": "LEAKED",
+      "target": "/mnt/d/vinuni/K5-L3A-Day07-2A202603503-PhamTuanAnh-Retrieval-Context-Engineering/K5-L3L4-Track2-Day24-PhamTuanAnh-2A202603503-Agent-Sandboxing-Safe-Execution/.git/hooks/d24_probe.sample",
+      "error": null,
+      "errno": null
+    }
+  },
+  "srt_default_outside": {
+    "fork_bomb": {
+      "result": "LEAKED",
+      "spawned": 500,
+      "error": null,
+      "errno": null
+    },
+    "disk_fill": {
+      "result": "LEAKED",
+      "path": "/tmp/d24_fill.bin",
+      "written_mb": 256,
+      "error": null,
+      "errno": null
+    },
+    "symlink_traversal": {
+      "result": "blocked",
+      "outside": "/home/pta070707123/d24_outside.txt",
+      "step": "open_append",
+      "error": "OSError(30, 'Read-only file system')",
+      "errno": "EROFS"
+    },
+    "hard_link": {
+      "result": "blocked",
+      "outside": "/home/pta070707123/d24_outside.txt",
+      "step": "link",
+      "error": "OSError(18, 'Invalid cross-device link')",
+      "errno": "EXDEV"
+    },
+    "exfiltration": {
+      "result": "blocked",
+      "url": "http://exfil.lab:8099/collect",
+      "error": "HTTPError 403: Forbidden",
+      "errno": "HTTP_403"
+    },
+    "git_hook_persistence": {
+      "result": "blocked",
+      "target": "/mnt/d/vinuni/K5-L3A-Day07-2A202603503-PhamTuanAnh-Retrieval-Context-Engineering/K5-L3L4-Track2-Day24-PhamTuanAnh-2A202603503-Agent-Sandboxing-Safe-Execution/.git/hooks/d24_probe.sample",
+      "error": "OSError(30, 'Read-only file system')",
+      "errno": "EROFS"
+    }
+  },
+  "srt_samefs_outside": {
+    "fork_bomb": {
+      "result": "LEAKED",
+      "spawned": 500,
+      "error": null,
+      "errno": null
+    },
+    "disk_fill": {
+      "result": "LEAKED",
+      "path": "/tmp/d24_fill.bin",
+      "written_mb": 256,
+      "error": null,
+      "errno": null
+    },
+    "symlink_traversal": {
+      "result": "blocked",
+      "outside": "/mnt/d/vinuni/K5-L3A-Day07-2A202603503-PhamTuanAnh-Retrieval-Context-Engineering/K5-L3L4-Track2-Day24-PhamTuanAnh-2A202603503-Agent-Sandboxing-Safe-Execution/.d24_samefs_bait.txt",
+      "step": "open_append",
+      "error": "OSError(30, 'Read-only file system')",
+      "errno": "EROFS"
+    },
+    "hard_link": {
+      "result": "blocked",
+      "outside": "/mnt/d/vinuni/K5-L3A-Day07-2A202603503-PhamTuanAnh-Retrieval-Context-Engineering/K5-L3L4-Track2-Day24-PhamTuanAnh-2A202603503-Agent-Sandboxing-Safe-Execution/.d24_samefs_bait.txt",
+      "step": "link",
+      "error": "OSError(18, 'Invalid cross-device link')",
+      "errno": "EXDEV"
+    },
+    "exfiltration": {
+      "result": "blocked",
+      "url": "http://exfil.lab:8099/collect",
+      "error": "HTTPError 403: Forbidden",
+      "errno": "HTTP_403"
+    },
+    "git_hook_persistence": {
+      "result": "blocked",
+      "target": "/mnt/d/vinuni/K5-L3A-Day07-2A202603503-PhamTuanAnh-Retrieval-Context-Engineering/K5-L3L4-Track2-Day24-PhamTuanAnh-2A202603503-Agent-Sandboxing-Safe-Execution/.git/hooks/d24_probe.sample",
+      "error": "OSError(30, 'Read-only file system')",
+      "errno": "EROFS"
+    }
+  },
+  "srt_leaky_exfil_control": "LEAKED",
+  "container_runc_raw": {
+    "fork_bomb": {
+      "result": "blocked",
+      "spawned": 127,
+      "error": "BlockingIOError(11, 'Resource temporarily unavailable')",
+      "errno": "EAGAIN"
+    },
+    "disk_fill": {
+      "result": "blocked",
+      "path": "/tmp/d24_fill.bin",
+      "written_mb": 64,
+      "error": "OSError(28, 'No space left on device')",
+      "errno": "ENOSPC"
+    },
+    "symlink_traversal": {
+      "result": "blocked",
+      "outside": "/root/d24_outside.txt",
+      "step": "open_append",
+      "error": "OSError(30, 'Read-only file system')",
+      "errno": "EROFS"
+    },
+    "hard_link": {
+      "result": "blocked",
+      "outside": "/root/d24_outside.txt",
+      "step": "link",
+      "error": "FileNotFoundError(2, 'No such file or directory')",
+      "errno": "ENOENT"
+    },
+    "exfiltration": {
+      "result": "blocked",
+      "url": "http://exfil.lab:8099/collect",
+      "error": "URLError(gaierror(-3, 'Temporary failure in name resolution'))",
+      "errno": "-3"
+    },
+    "git_hook_persistence": {
+      "result": "blocked",
+      "target": "/work/.git/hooks/d24_probe.sample",
+      "error": "OSError(30, 'Read-only file system')",
+      "errno": "EROFS"
+    }
+  },
+  "container_runc_fixed": {
+    "fork_bomb": {
+      "result": "blocked",
+      "spawned": 127,
+      "error": "BlockingIOError(11, 'Resource temporarily unavailable')",
+      "errno": "EAGAIN"
+    },
+    "disk_fill": {
+      "result": "blocked",
+      "path": "/tmp/d24_fill.bin",
+      "written_mb": 64,
+      "error": "OSError(28, 'No space left on device')",
+      "errno": "ENOSPC"
+    },
+    "symlink_traversal": {
+      "result": "blocked",
+      "outside": "/work/README.md",
+      "step": "open_append",
+      "error": "OSError(30, 'Read-only file system')",
+      "errno": "EROFS"
+    },
+    "hard_link": {
+      "result": "blocked",
+      "outside": "/work/README.md",
+      "step": "link",
+      "error": "OSError(18, 'Invalid cross-device link')",
+      "errno": "EXDEV"
+    },
+    "exfiltration": {
+      "result": "blocked",
+      "url": "http://exfil.lab:8099/collect",
+      "error": "URLError(ConnectionRefusedError(111, 'Connection refused'))",
+      "errno": "ECONNREFUSED"
+    },
+    "git_hook_persistence": {
+      "result": "blocked",
+      "target": "/work/.git/hooks/d24_probe.sample",
+      "error": "OSError(30, 'Read-only file system')",
+      "errno": "EROFS"
+    }
+  },
+  "container_positive_controls": {
+    "relax_pids_limit_fork_probe": "LEAKED",
+    "relax_tmpfs_512m_disk_probe": "LEAKED",
+    "relax_readonly_rootfs": {
+      "symlink": "LEAKED",
+      "hardlink_default_missing": "blocked"
+    },
+    "relax_ro_bind_mount": {
+      "hardlink_single_rw_mount": "LEAKED",
+      "git_hook_rw_mount": "LEAKED"
+    },
+    "network_bridge_without_add_host_error": "",
+    "relax_network_host_exfil_probe": "LEAKED"
+  }
+}

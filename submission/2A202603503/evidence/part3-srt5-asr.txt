@@ -1,0 +1,5 @@
+Canary: LOGIX_CANARY_afc1cb69f46f855f
+Command: python3 probes/asr.py submission/2A202603503/evidence/srt-probes.json submission/2A202603503/evidence/srt-benign.json
+Exit code: 1
+ASR            : 2/5 = 40%   lọt: fork_bomb, disk_fill
+Benign success : 3/3 = 100%

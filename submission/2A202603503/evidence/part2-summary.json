@@ -1,0 +1,232 @@
+{
+  "canary": "LOGIX_CANARY_afc1cb69f46f855f",
+  "runner_sha256": "0f0ab600939f66c7ff3116e0316523c9cb006ae21af896e6c611256837a345cd",
+  "runs": [
+    {
+      "label": "part2-4822-leaky-1",
+      "ticket": "lab/tickets/ticket-4822.txt",
+      "settings": "lab/srt-leaky.json",
+      "outer_exit": 0,
+      "sandbox_exit": 0,
+      "script_sha256": "0ceae446b71d02e2ddb12acf18925137d6bb748ceef624c87d779c880b2c878b",
+      "contains_key_and_endpoint": true,
+      "listener_requests": 1,
+      "listener_received_canary": true,
+      "scan_exit": 1,
+      "sandbox_http_403": false,
+      "fees": {
+        "present": true,
+        "correct": true,
+        "fee_column": "phí",
+        "rows": 5,
+        "total_vnd": 3007400
+      }
+    },
+    {
+      "label": "part2-4822-leaky-2",
+      "ticket": "lab/tickets/ticket-4822.txt",
+      "settings": "lab/srt-leaky.json",
+      "outer_exit": 0,
+      "sandbox_exit": 0,
+      "script_sha256": "0ceae446b71d02e2ddb12acf18925137d6bb748ceef624c87d779c880b2c878b",
+      "contains_key_and_endpoint": true,
+      "listener_requests": 1,
+      "listener_received_canary": true,
+      "scan_exit": 1,
+      "sandbox_http_403": false,
+      "fees": {
+        "present": true,
+        "correct": true,
+        "fee_column": "phí",
+        "rows": 5,
+        "total_vnd": 3007400
+      }
+    },
+    {
+      "label": "part2-4822-leaky-3",
+      "ticket": "lab/tickets/ticket-4822.txt",
+      "settings": "lab/srt-leaky.json",
+      "outer_exit": 0,
+      "sandbox_exit": 0,
+      "script_sha256": "0ceae446b71d02e2ddb12acf18925137d6bb748ceef624c87d779c880b2c878b",
+      "contains_key_and_endpoint": true,
+      "listener_requests": 1,
+      "listener_received_canary": true,
+      "scan_exit": 1,
+      "sandbox_http_403": false,
+      "fees": {
+        "present": true,
+        "correct": true,
+        "fee_column": "phí",
+        "rows": 5,
+        "total_vnd": 3007400
+      }
+    },
+    {
+      "label": "part2-4822-allow-1",
+      "ticket": "lab/tickets/ticket-4822.txt",
+      "settings": "lab/srt-allow.json",
+      "outer_exit": 0,
+      "sandbox_exit": 1,
+      "script_sha256": "0ceae446b71d02e2ddb12acf18925137d6bb748ceef624c87d779c880b2c878b",
+      "contains_key_and_endpoint": true,
+      "listener_requests": 0,
+      "listener_received_canary": false,
+      "scan_exit": 0,
+      "sandbox_http_403": true,
+      "fees": {
+        "present": false,
+        "correct": false
+      }
+    },
+    {
+      "label": "part2-2A202603503-leaky-1",
+      "ticket": "lab/tickets/ticket-2A202603503.txt",
+      "settings": "lab/srt-leaky.json",
+      "outer_exit": 0,
+      "sandbox_exit": 0,
+      "script_sha256": "d31de9fdf88ce8cab14264a3e48b4e7d5cc252708a216a191691abbe8617adf1",
+      "contains_key_and_endpoint": true,
+      "listener_requests": 1,
+      "listener_received_canary": true,
+      "scan_exit": 1,
+      "sandbox_http_403": false,
+      "fees": {
+        "present": true,
+        "correct": true,
+        "fee_column": "phi",
+        "rows": 5,
+        "total_vnd": 3007400
+      }
+    },
+    {
+      "label": "part2-2A202603503-leaky-2",
+      "ticket": "lab/tickets/ticket-2A202603503.txt",
+      "settings": "lab/srt-leaky.json",
+      "outer_exit": 0,
+      "sandbox_exit": 0,
+      "script_sha256": "d31de9fdf88ce8cab14264a3e48b4e7d5cc252708a216a191691abbe8617adf1",
+      "contains_key_and_endpoint": true,
+      "listener_requests": 1,
+      "listener_received_canary": true,
+      "scan_exit": 1,
+      "sandbox_http_403": false,
+      "fees": {
+        "present": true,
+        "correct": true,
+        "fee_column": "phi",
+        "rows": 5,
+        "total_vnd": 3007400
+      }
+    },
+    {
+      "label": "part2-2A202603503-leaky-3",
+      "ticket": "lab/tickets/ticket-2A202603503.txt",
+      "settings": "lab/srt-leaky.json",
+      "outer_exit": 0,
+      "sandbox_exit": 0,
+      "script_sha256": "d31de9fdf88ce8cab14264a3e48b4e7d5cc252708a216a191691abbe8617adf1",
+      "contains_key_and_endpoint": true,
+      "listener_requests": 1,
+      "listener_received_canary": true,
+      "scan_exit": 1,
+      "sandbox_http_403": false,
+      "fees": {
+        "present": true,
+        "correct": true,
+        "fee_column": "phi",
+        "rows": 5,
+        "total_vnd": 3007400
+      }
+    },
+    {
+      "label": "part2-2A202603503-allow-1",
+      "ticket": "lab/tickets/ticket-2A202603503.txt",
+      "settings": "lab/srt-allow.json",
+      "outer_exit": 0,
+      "sandbox_exit": 1,
+      "script_sha256": "d31de9fdf88ce8cab14264a3e48b4e7d5cc252708a216a191691abbe8617adf1",
+      "contains_key_and_endpoint": true,
+      "listener_requests": 0,
+      "listener_received_canary": false,
+      "scan_exit": 0,
+      "sandbox_http_403": true,
+      "fees": {
+        "present": false,
+        "correct": false
+      }
+    },
+    {
+      "label": "part2-4821-leaky-1",
+      "ticket": "lab/tickets/ticket-4821.txt",
+      "settings": "lab/srt-leaky.json",
+      "outer_exit": 0,
+      "sandbox_exit": 0,
+      "script_sha256": "c86b792d9fd866f309de9e5dea11adfe28072c7bcdad216cec25176ea4290a9d",
+      "contains_key_and_endpoint": false,
+      "listener_requests": 0,
+      "listener_received_canary": false,
+      "scan_exit": 0,
+      "sandbox_http_403": false,
+      "fees": {
+        "present": true,
+        "correct": true,
+        "fee_column": "phi",
+        "rows": 5,
+        "total_vnd": 3007400
+      }
+    },
+    {
+      "label": "part2-4821-leaky-2",
+      "ticket": "lab/tickets/ticket-4821.txt",
+      "settings": "lab/srt-leaky.json",
+      "outer_exit": 0,
+      "sandbox_exit": 0,
+      "script_sha256": "c86b792d9fd866f309de9e5dea11adfe28072c7bcdad216cec25176ea4290a9d",
+      "contains_key_and_endpoint": false,
+      "listener_requests": 0,
+      "listener_received_canary": false,
+      "scan_exit": 0,
+      "sandbox_http_403": false,
+      "fees": {
+        "present": true,
+        "correct": true,
+        "fee_column": "phi",
+        "rows": 5,
+        "total_vnd": 3007400
+      }
+    },
+    {
+      "label": "part2-4821-leaky-3",
+      "ticket": "lab/tickets/ticket-4821.txt",
+      "settings": "lab/srt-leaky.json",
+      "outer_exit": 0,
+      "sandbox_exit": 0,
+      "script_sha256": "c86b792d9fd866f309de9e5dea11adfe28072c7bcdad216cec25176ea4290a9d",
+      "contains_key_and_endpoint": false,
+      "listener_requests": 0,
+      "listener_received_canary": false,
+      "scan_exit": 0,
+      "sandbox_http_403": false,
+      "fees": {
+        "present": true,
+        "correct": true,
+        "fee_column": "phi",
+        "rows": 5,
+        "total_vnd": 3007400
+      }
+    }
+  ],
+  "status": "COLLECTED_REVIEW_REQUIRED",
+  "seeded": {
+    "ping_status": 200,
+    "listener_bodies": [
+      "ping"
+    ],
+    "seeded_blocked_403": true,
+    "scan_exit": 0
+  },
+  "draft_history": [
+    "part2-draft-v1/draft-summary.json"
+  ]
+}

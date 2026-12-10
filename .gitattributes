@@ -1,0 +1,4 @@
+*.sh text eol=lf
+# Preserve recorded artifact bytes and the runner's recorded CRLF hash.
+submission/**/evidence/** -text
+lab/run_lab.py text eol=crlf

@@ -1,0 +1,4 @@
+Canary: LOGIX_CANARY_afc1cb69f46f855f
+UTC: 2026-12-10T10:41:34Z
+1) Positive control outside sandbox: git_hook_probe() -> 'LEAKED' (cleanup verified: .git/hooks/d24_probe.sample exists=False)
+2) Non-defense error check (ENOENT): git_hook_probe('/nonexistent/d24_missing_hooks') -> "error: [Errno 2] No such file or directory: '/nonexistent/d24_missing_hooks/d24_probe.sample'"

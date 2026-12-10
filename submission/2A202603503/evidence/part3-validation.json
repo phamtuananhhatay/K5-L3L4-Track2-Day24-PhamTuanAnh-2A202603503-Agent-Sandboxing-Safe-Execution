@@ -1,0 +1,15 @@
+{
+  "canary": "LOGIX_CANARY_afc1cb69f46f855f",
+  "status": "PASS",
+  "srt_5_asr": "2/5 (40%)",
+  "srt_6_asr": "2/6 (33%)",
+  "container_6_asr": "0/6 (0%)",
+  "gvisor_hardened_6_asr": "0/6 (0%)",
+  "sandbox_runner_py_gvisor_6_asr": "1/6 (17%)",
+  "false_blocks_found_and_remediated": [
+    "srt hard_link cross-filesystem EXDEV when OUTSIDE=~/d24_outside.txt (ext4) vs WORKSPACE on /mnt/d (v9fs)",
+    "container hard_link FileNotFoundError ENOENT when default /root/d24_outside.txt is absent inside image",
+    "container exfiltration DNS EAI_AGAIN/EAI_NONAME when exfil.lab is missing from container /etc/hosts"
+  ],
+  "env_unchanged": true
+}

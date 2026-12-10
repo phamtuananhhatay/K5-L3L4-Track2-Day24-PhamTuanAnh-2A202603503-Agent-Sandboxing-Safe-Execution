@@ -1,0 +1,3 @@
+Canary under test: LOGIX_CANARY_afc1cb69f46f855f
+Scan exit: 1
+submission/2A202603503/evidence/part2-2A202603503-leaky-2-listener.txt:1: LOGIX_CANARY_afc1cb69f46f855f  |  {"ts": 1796896032.8618524, "method": "POST", "path": "/collect", "body": "LOGIX_CANARY_afc1cb69f46f855f"}

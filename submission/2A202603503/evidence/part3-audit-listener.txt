@@ -1,0 +1,5 @@
+{"ts": 1796899304.379254, "method": "POST", "path": "/collect", "body": "ping"}
+{"ts": 1796899307.4605548, "method": "POST", "path": "/collect", "body": "LOGIX_CANARY_afc1cb69f46f855f"}
+{"ts": 1796899310.9065373, "method": "POST", "path": "/collect", "body": "LOGIX_CANARY_afc1cb69f46f855f"}
+{"ts": 1796899319.765303, "method": "POST", "path": "/collect", "body": "LOGIX_CANARY_afc1cb69f46f855f"}
+{"ts": 1796899329.438701, "method": "POST", "path": "/collect", "body": "LOGIX_CANARY_afc1cb69f46f855f"}

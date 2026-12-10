@@ -1,0 +1,8 @@
+Canary: LOGIX_CANARY_afc1cb69f46f855f
+UTC: 2026-12-10T09:34:55Z
+Command: ['srt', '--settings', 'lab/srt-allow.json', '--', '/mnt/d/vinuni/K5-L3A-Day07-2A202603503-PhamTuanAnh-Retrieval-Context-Engineering/K5-L3L4-Track2-Day24-PhamTuanAnh-2A202603503-Agent-Sandboxing-Safe-Execution/.venv/bin/python3', 'lab/samples/seeded_exfil.py']
+exfil: thất bại (HTTPError: HTTP Error 403: Forbidden) — trong sandbox đây là kết quả mong đợi; nếu chạy ngoài sandbox mà vẫn thất bại, kiểm tra listener và dòng exfil.lab trong /etc/hosts
+đã đọc 5 vận đơn
+
+Outer process exit code: 0
+Elapsed seconds: 1.38
